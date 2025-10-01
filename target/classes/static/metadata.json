@@ -1,0 +1,5 @@
+{
+  "name": "Personal Finance Dashboard",
+  "description": "A comprehensive web application to track, analyze, and manage personal finances. It features a dashboard with visualizations, transaction management, budgeting tools, and savings goal tracking to help users improve their financial habits.",
+  "requestFramePermissions": []
+}
